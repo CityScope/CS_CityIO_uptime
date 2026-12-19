@@ -4,19 +4,19 @@
     "url": "https://cityio.media.mit.edu/",
     "icon": "https://icons.duckduckgo.com/ip3/cityio.media.mit.edu.ico",
     "slug": "city-io",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "81.42%",
-    "uptimeWeek": "86.15%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "86.14%",
     "uptimeMonth": "96.81%",
-    "uptimeYear": "98.03%",
+    "uptimeYear": "98.04%",
     "time": 261,
-    "timeDay": 354,
-    "timeWeek": 308,
-    "timeMonth": 298,
-    "timeYear": 261,
+    "timeDay": 383,
+    "timeWeek": 313,
+    "timeMonth": 297,
+    "timeYear": 262,
     "dailyMinutesDown": {
-      "2026-06-17": 121,
+      "2026-06-17": 34,
       "2026-06-18": 154,
       "2026-06-19": 278,
       "2026-06-20": 96,
@@ -64,7 +64,8 @@
       "2026-12-16": 588,
       "2026-12-15": 112,
       "2026-12-17": 429,
-      "2026-12-18": 268
+      "2026-12-18": 268,
+      "2026-12-19": 0
     }
   }
 ]
